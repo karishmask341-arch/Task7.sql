@@ -1,0 +1,27 @@
+Legacy Schema - Before
+
+LEGACY_ORDERS
+------------------------
+order_id
+cust_name
+cust_email
+order_dt
+total_amt
+
+
+
+Normalized Schema - After
+
+CUSTOMERS
+------------------------
+customer_id (PK)
+name
+email (Unique)
+
+ORDERS
+------------------------
+order_id (PK)
+customer_id (FK → CUSTOMERS.customer_id)
+order_date
+amount
+
